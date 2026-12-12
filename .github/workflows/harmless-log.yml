@@ -1,0 +1,16 @@
+name: Harmless log
+
+on:
+  push:
+    branches: [develop]
+  pull_request:
+    branches: [master]
+
+permissions: {}
+
+jobs:
+  marker:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Print empirical marker
+        run: echo "EMPIRICAL_REPLICA_MARKER develop PR internal-fork only; no upstream submit"
